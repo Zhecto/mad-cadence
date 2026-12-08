@@ -25,8 +25,9 @@ Closes #
 
 <!-- For visible changes. -->
 
-## Checklist
+## Definition of Done
 
+- [ ] All acceptance criteria in the linked issue are met
 - [ ] `.\gradlew build` passes locally
 - [ ] CI is green
 - [ ] I played the game and it runs
