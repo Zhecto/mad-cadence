@@ -1,0 +1,27 @@
+name: Feature request
+description: An idea that is not in the milestone plan yet
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What is missing or frustrating for the player or developer?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: input
+    id: target
+    attributes:
+      label: Target
+      placeholder: A milestone number, or "after v1.0"
