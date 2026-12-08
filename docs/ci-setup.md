@@ -52,6 +52,13 @@ git revert HEAD --no-edit; git push
 3. If a test failed, download `test-report` from the run's summary page and open `index.html`.
 4. Reproduce it locally with `.\gradlew build`.
 
+## Failures that are not your code
+
+`Received status code 429 ... Too Many Requests` means Maven Central rate-limited the
+shared GitHub runner while Gradle was downloading dependencies. This happened during
+setup. Re-run the failed job (**Re-run failed jobs** on the run page, or
+`gh run rerun <run-id> --failed`). Do not change code to work around it.
+
 ## Decisions
 
 | Decision | Why | What would change it |
