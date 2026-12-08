@@ -8,6 +8,6 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 class SmokeTest {
     @Test
     void junitRuns() {
-        assertEquals(4, 2 + 2);
+        assertEquals(5, 2 + 2);
     }
 }
